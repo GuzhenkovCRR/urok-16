@@ -1,0 +1,180 @@
+<!Doctype html>
+<html lang="ru">
+		<!-- IDE -->
+	<head>
+		<meta charset="UTF-8">
+		<link rel="stylesheet" href="style.css">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title> Geometry dash </title>
+	</head>
+	<body>
+		<!-- Hello World -->
+		<header id="hero"> <h1> Привет! этот сайт про игру Geometry dash </h1>
+      <nav>
+          <ul>
+            <a href = "#about"> <li>Что это такое?</li> </a>
+            <a href = "#gameplay"> <li>Геймплей</li> </a>
+            <a href = "#other"> <li>Прочее</li> </a>
+          </ul>
+      </nav>
+    </header>
+		<main>
+			<section id="about" class="info-block">
+    <p id="about-description">   Geometry Dash</p>
+    <p>  <strong> </strong> </p> </section>
+		<hr>
+      <button id="about-description1", type="button1"> Показать описание 1</button>
+      <button id="about-description2", type="button2"> Показать описание 2</button>
+			<section id="gameplay" class="info-block">
+    <section id="gallery" class="info-block">
+		<h2> <strong> Геймплей: </strong> </h2>
+    <img src="img/images.jpg"
+         alt = "Основатель CherryTeam: Vernam."
+         loading="lazy"
+         height="500" width="500">
+    </section>
+        <p> В игре присутствует 7 режимов игры: <em>куб, корабль, волна, НЛО, шар, паук и свингкоптер. </em>У каждого режима своё управление и физика.</p>
+		<p> Помимо режимов в игре есть и 2 типа порталов: <em>зеркальные и гравитационные</em> <p> </section>
+		<hr>
+			<section id="other" class="info-block">
+		<h3> <strong> Прочее: </strong> </h3>
+        <section id="table-facts" class="info-block">
+              <table>
+                  <thead>
+                      <tr>
+                          <th> Дата </th>
+                          <th> Что произошло </th>
+                      </tr>
+                  </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      2014 год
+                    </td>
+                    <td>
+                      Верификация Cataclysm игроком Gboy
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+        </section>
+
+        <h3>Дополнительные факты</h3>
+        <ul id="facts-list"></ul>
+        <p>
+            <label for="new-fact-input">Новый факт</label><br>
+            <input type="text" id="new-fact-input" minlength="5" maxlength="100">
+        </p>
+        <button id="add-fact-button" type="button">Добавить факт</button>
+        <p id="fact-status"></p>
+		<p> Также в этой игре можно создавать уровни и даже есть 3 главных списка сложнейших уровней: <em>Global Demonlist, Pointercrate Demonlist и All Rated Extreme Demons List (сокращённо AREDL)</em>. </p> </section>
+		<section id="links" class="info-block">
+      <a href="file:///Z:/Воскресенье%2015-30%20веб/Рожков%20Роман/index.html#other" target="_blank" rel="noopener norefferer">
+        Имба ссылка
+      </a>
+<div class="hero-actions">
+    <button id="change-background-button" type="button"> Изменить фон </button>
+    <button id="reset-background-button" type="button"> Вернуть фон </button>
+</div>
+
+    <p> Учебная страница о Geometry Dash </p>
+    </section>
+      <section id="feedback" class="info-block">
+        <form>
+          <p>
+              <label for="user-name">Имя</label><br>
+              <input type="text"
+                     id="user-name" name="user-name"
+                     required minlength="2">
+            </p>
+            <p>
+                <label for="user-email">Email</label><br>
+                <input type="email"
+                       id="user-email" name="user-email" required>
+            </p>
+            <p>
+                <label for="user-message">Отзыв</label><br>
+              <textarea id="user-message"
+                        name="user-message"
+                        rows="5" cols="30" required></textarea>
+          </p>
+          <h4> Предпросмотр отзыва </h4>
+          <button type="submit">Отправить отзыв</button>
+        </form>
+        <form id="feedback-form">
+          <p>
+              <label for="rating-input"> Оценка от 1 до 5 </label><br>
+              <input type="number" id="rating-input" name="rating" min="1" max="5" required>
+          </p>
+          <button type="submit"> Отправить отзыв </button>
+          <button type="add-comment-button" type="button"> Добавить коммент </button>
+        </form>
+
+
+        <img id="result-rating" src="img/normal.png.png" alt="Результат оценки" width="160" height="160">
+
+        <h3>Комментарии пользователей</h3>
+        <div id="comments-list"></div>
+        <p id="comment-status"></p>
+      </section>
+
+      <section id="reccomend" class="info-block">
+          <h2>Рекомендации</h2>
+          <div class="grid-list">
+            <p class="grid-item"> Рекомендация 1</p>
+            <p class="grid-item"> Рекомендация 2</p>
+            <p class="grid-item"> Рекомендация 3</p>
+            <p class="grid-item"> Рекомендация 4</p>
+            <p class="grid-item"> Рекомендация 5</p>
+            <p class="grid-item"> Рекомендация 6</p>
+          </div>
+      </section>
+      <section>
+          <h2 id="gallery-title">Галерея</h2>
+          <img id="gallery-main-image" src="img/geometrydash-gallery.svg" alt="Стиллизованная иллюстрация">
+          <p id="gallery-current-image-name"></p>
+          <button id="previous-gallery-image-button" type="button">Предыдущая картинка</button>
+          <button id="next-gallery-image-button" type="button">Следующая картинка</button>
+      </section>
+      <footer>
+      </footer>
+    </main>
+    <script src="main.js"> </script>
+	</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

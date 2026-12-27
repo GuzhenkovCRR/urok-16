@@ -1,0 +1,188 @@
+body {
+    background: #71d7d9;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    font-weight: 700;
+    text-align: center;
+   }
+
+#hero {
+    background-color: #71d7d9;
+}
+
+.info-block {
+    background-color: #71d7d9;
+    color: blue;
+    text-align: left;
+
+}
+
+footer {
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav li {
+    font-weight: 900;
+    color: cornflowerblue;
+}
+
+nav a {
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+
+nav li:hover {
+    color: red;
+    background: yellowgreen;
+    font-size: 24px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+#gallery {
+    text-align: center;
+    }
+
+#table-facts{
+text-align: center;
+}
+
+
+input:focus,
+textarea:focus{
+    outline: 2px solid #163A59;
+    background-color: #f3f8fc;
+}
+
+button{
+    background-color: #163A59;
+    color: white;
+    font-weight: bold;
+}
+
+
+*   {
+    box-sizing: border-box;
+}
+.info-block {
+    padding: 24px;
+    margin-bottom: 20px;
+    border: 2px solid #d8e4fD;
+}
+
+body {
+    margin: 0;
+}
+#hero {
+    padding: 32px 20px;
+}
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center();
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+
+.grid-item{
+    transition: background-color 0.3s ease, border 0.3s ease;
+    padding: 20px;
+    border: 2px solid #d8e4f0;
+    background-color: #ffffff;
+}
+.grid-item:hover {
+    background-color: #f3f8fc;
+    border: 2px solid #a8c8e6;
+}
+
+
+.grid-list{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 800px) {
+    .grid-list {
+      grid-template-columns: 1fr;
+    }
+
+    nav ul {
+       gap: 10px;
+    }
+
+
+    main {
+       padding: 16px;
+    }
+
+
+    .info-block {
+       padding: 18px;
+    }
+
+}
+
+@font-face {
+  font-family: 'Oxygene 1';
+  src: url('OXYGENE1.TTF') format('truetype');
+}
+
+body {
+  font-family: 'OXYGENE1', sans-serif;
+}
+
+body.changed-background {
+    background-color:   #333;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
