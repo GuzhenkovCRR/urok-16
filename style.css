@@ -145,11 +145,6 @@ header {
 
 }
 
-@font-face {
-  font-family: 'Oxygene 1';
-  src: url('OXYGENE1.TTF') format('truetype');
-}
-
 body {
   font-family: 'OXYGENE1', sans-serif;
 }
@@ -159,7 +154,9 @@ body.changed-background {
 }
 
 
-
+td {
+text-align: center;
+}
 
 
 
